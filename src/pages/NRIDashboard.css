@@ -1,0 +1,80 @@
+.nri-dashboard {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.nri-dashboard h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.status-card {
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.status-card.safe {
+  background-color: #28a745;
+}
+
+.status-card.alert {
+  background-color: #dc3545;
+}
+
+.status-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+.action-btn:hover {
+  background-color: #0056b3;
+}
+
+.alert-history h4 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.alert-history ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.alert-history li {
+  padding: 10px;
+  background: #f1f1f1;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.alert-time {
+  font-weight: bold;
+  color: #666;
+}
